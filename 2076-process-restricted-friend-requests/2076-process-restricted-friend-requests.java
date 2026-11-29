@@ -14,13 +14,15 @@ class Solution {
             int v = requests[i][1];
             boolean can_be_frnds = true;
 
-            for(int[] res : restrictions){
-                int x = res[0];
-                int y = res[1];
+            if(find(u) != find(v)){
+                for(int[] res : restrictions){
+                    int x = res[0];
+                    int y = res[1];
 
-                if((find(u) == find(x) && find(v) == find(y)) || (find(u) == find(y) && find(v) == find(x))){
-                    can_be_frnds = false;
-                    break;
+                    if((find(u) == find(x) && find(v) == find(y)) || (find(u) == find(y) && find(v) == find(x))){
+                        can_be_frnds = false;
+                        break;
+                    }
                 }
             }
 
@@ -28,6 +30,7 @@ class Solution {
                 union(u, v);
                 result[i] = true;
             }
+            
         }
 
         return result;
