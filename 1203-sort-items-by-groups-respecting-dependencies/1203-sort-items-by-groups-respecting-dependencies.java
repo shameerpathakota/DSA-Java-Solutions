@@ -110,7 +110,7 @@ class Solution {
         for(int i = 0; i < graph.length; i++){
             graph[i] = new ArrayList<>();
         }
-        HashSet<Long> set = new HashSet<>();
+        // HashSet<Long> set = new HashSet<>();
 
         for(int i = 0; i < beforeItems.size(); i++){
             for(int j = 0; j < beforeItems.get(i).size(); j++){
@@ -122,12 +122,14 @@ class Solution {
                     int source = group[u];
                     int dest = group[v];
 
-                    long key = (long) source * graph.length + dest;
+                    // long key = (long) source * graph.length + dest;
+                    graph[source].add(new Edge(source, dest));
+                    indegree[dest]++;
 
-                    if (set.add(key)) {
-                        graph[source].add(new Edge(source, dest));
-                        indegree[dest]++;
-                    }
+                    // if (set.add(key)) {
+                    //     graph[source].add(new Edge(source, dest));
+                    //     indegree[dest]++;
+                    // }
                 }
             }
         }
