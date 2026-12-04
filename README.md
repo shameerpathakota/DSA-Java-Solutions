@@ -61,6 +61,7 @@
 | [0493-reverse-pairs](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0493-reverse-pairs) |
 | [0500-keyboard-row](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0500-keyboard-row) |
 | [0523-continuous-subarray-sum](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0523-continuous-subarray-sum) |
+| [0525-contiguous-array](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -443,6 +444,7 @@
 | [0480-sliding-window-median](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0480-sliding-window-median) |
 | [0500-keyboard-row](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0500-keyboard-row) |
 | [0523-continuous-subarray-sum](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0523-continuous-subarray-sum) |
+| [0525-contiguous-array](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0567-permutation-in-string) |
 | [0720-longest-word-in-dictionary](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0720-longest-word-in-dictionary) |
@@ -628,6 +630,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0523-continuous-subarray-sum](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0523-continuous-subarray-sum) |
+| [0525-contiguous-array](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0724-find-pivot-index) |
