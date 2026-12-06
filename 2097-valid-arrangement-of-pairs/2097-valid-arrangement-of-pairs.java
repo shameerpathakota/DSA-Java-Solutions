@@ -1,5 +1,5 @@
 class Solution {
-    public int[][] validArrangement(int[][] pairs) {
+    public static int[][] validArrangement(int[][] pairs) {
         /*step 1 : Build the graph. along with calculate the indegree and outdegree of each node*/
         HashMap<Integer, List<Integer>> graph = new HashMap<>();
 
@@ -16,8 +16,8 @@ class Solution {
             outdegree.put(u, outdegree.getOrDefault(u, 0)+1);
         }
 
-        //step 2 : find the starting vertex
-        // starting vertex = outdegree[node] - indegree[node] == 1;
+        //step 2 : find the starting_vertex
+        // starting_vertex = outdegree[node] - indegree[node] == 1;
 
         int starting_vertex = pairs[0][0];//initially assume..
 
@@ -30,33 +30,26 @@ class Solution {
 
 
         List<Integer> eulerPath = new ArrayList<>();
-        Stack<Integer> stack = new Stack<>();
-        stack.push(starting_vertex);
+        dfs(graph, starting_vertex, eulerPath);
 
-    while(!stack.isEmpty()){
-        int curr = stack.peek();
+        Collections.reverse(eulerPath);
+        int[][] result = new int[eulerPath.size() - 1][2];
 
-        if(graph.containsKey(curr) && graph.get(curr).size() != 0){
+        for(int i = 0; i < eulerPath.size() - 1; i++){
+            result[i][0] = eulerPath.get(i);
+            result[i][1] = eulerPath.get(i+1);
+        }
+        
+        return result;
+
+    }
+
+    static void dfs(HashMap<Integer, List<Integer>> graph, int curr, List<Integer> eulerPath){
+        while(graph.containsKey(curr) && graph.get(curr).size() != 0){
             int neighbor = graph.get(curr).remove(graph.get(curr).size() - 1);
-            stack.push(neighbor);
+            dfs(graph, neighbor, eulerPath);
         }
-        else{
-            eulerPath.add(curr);
-            stack.pop();
-        }
-    }
 
-    Collections.reverse(eulerPath);
-    int[][] result = new int[eulerPath.size() - 1][2];
-
-    for(int i = 0; i < eulerPath.size() - 1; i++){
-        result[i][0] = eulerPath.get(i);
-        result[i][1] = eulerPath.get(i+1);
-    }
-
-    return result;
-
-
-
+        eulerPath.add(curr);
     }
 }
