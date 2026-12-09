@@ -124,6 +124,7 @@
 | [2256-minimum-average-difference](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2270-number-of-ways-to-split-array](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2270-number-of-ways-to-split-array) |
+| [2301-match-substring-after-replacement](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
@@ -370,6 +371,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2390-removing-stars-from-a-string](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2409-count-days-spent-together](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2409-count-days-spent-together) |
@@ -472,6 +474,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2094-finding-3-digit-even-numbers](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
+| [2301-match-substring-after-replacement](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2301-match-substring-after-replacement) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2747-count-zero-request-servers](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -860,6 +863,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [2301-match-substring-after-replacement](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2301-match-substring-after-replacement) |
 ## Matrix
 |  |
 | ------- |
