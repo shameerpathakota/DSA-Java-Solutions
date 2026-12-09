@@ -1,61 +1,33 @@
 class Solution {
-    public static boolean matchReplacement(String s, String sub, char[][] mappings) {
-        if(s.contains(sub)){
-            return true;
-        }
-        HashMap<Character, StringBuilder> map = new HashMap<>();
-        for(char[] chars : mappings){
-            char c = chars[0];
-            char replace = chars[1];
-            map.put(c, map.getOrDefault(c, new StringBuilder()).append(replace));
-        }
-
-
-        StringBuilder s1 = new StringBuilder();
+    public boolean matchReplacement(String s, String sub, char[][] mappings) {
         int m = s.length();
         int n = sub.length();
 
-        for(int i = 0; i < n; i++){
-            s1.append(s.charAt(i));
+        Map<Character, Set<Character>> mp = new HashMap<>(); //You can also use boolean[][] mp = new boolean[128][128]; where mp[from][to] =  true means mapping exists
+        for (char[] mapping : mappings) {
+            char from = mapping[0];
+            char to = mapping[1];
+
+            mp.computeIfAbsent(from, k -> new HashSet<>()).add(to);
         }
 
-        if(solve(s1, sub, map)){
-            return true;
-        }
+        for (int i = 0; i <= m - n; i++) {
+            boolean found = true;
 
-        for(int i = n; i < m; i++){
-            s1.deleteCharAt(0);
-            s1.append(s.charAt(i));
-            if(solve(s1, sub, map)){
-                return true;
+            for (int j = 0; j < n; j++) {
+                char c1 = sub.charAt(j);
+                char c2 = s.charAt(i + j);
+
+                if (c1 != c2 && !mp.getOrDefault(c1, Collections.emptySet()).contains(c2)) {
+                    found = false;
+                    break;
+                }
             }
+
+            if (found)
+                return true;
         }
 
         return false;
-    }
-
-   static boolean solve(StringBuilder s1, String s2, HashMap<Character, StringBuilder> map){
-        int i = 0;
-        while(i < s1.length()){
-            if(s1.charAt(i) == s2.charAt(i)){
-                i++;
-            }
-            else{
-                if(map.containsKey(s2.charAt(i))){
-                    StringBuilder temp = map.get(s2.charAt(i));
-                    if(temp.indexOf(String.valueOf(s1.charAt(i))) != -1){
-                        i++;
-                    }
-                    else{
-                        return false;
-                    }
-                }
-                else{
-                    return false;
-                }
-            }
-        }
-
-        return true;
     }
 }
