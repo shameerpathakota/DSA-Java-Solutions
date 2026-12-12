@@ -1,11 +1,22 @@
 class Solution {
     public long maxProduct(int[] nums) {
-        Integer[] arr = new Integer[nums.length];
-        for(int i = 0; i < arr.length; i++){
-            arr[i] = nums[i];
+        //we can find the 2 largest numbers in the array by its absolute value.
+        int max1 = Integer.MIN_VALUE;
+        int max2 = Integer.MIN_VALUE;
+
+        for(int num : nums){
+            int abs = Math.abs(num);
+            if(abs > max1){
+                int temp = max1;
+                max1 = abs;
+                max2 = temp;
+            }
+            else if(abs > max2){
+                max2 = abs;
+            }
         }
 
-        Arrays.sort(arr, (a, b) -> Math.abs(b) - Math.abs(a));
-        return 100000L * Math.abs((long) arr[0]) * Math.abs((long) arr[1]);
+        return 100000L * (long)max1 * (long)max2;
+
     }
 }
