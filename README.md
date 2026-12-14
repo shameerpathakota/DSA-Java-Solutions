@@ -50,6 +50,7 @@
 | [0283-move-zeroes](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0347-top-k-frequent-elements](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -545,6 +546,7 @@
 | [0152-maximum-product-subarray](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0337-house-robber-iii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0337-house-robber-iii) |
 | [0518-coin-change-ii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0518-coin-change-ii) |
@@ -1082,6 +1084,7 @@
 | [0207-course-schedule](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0210-course-schedule-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0322-coin-change](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0542-01-matrix](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0542-01-matrix) |
@@ -1355,9 +1358,11 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
