@@ -60,6 +60,7 @@
 | [0485-max-consecutive-ones](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0493-reverse-pairs) |
 | [0500-keyboard-row](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0500-keyboard-row) |
+| [0518-coin-change-ii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0518-coin-change-ii) |
 | [0523-continuous-subarray-sum](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
@@ -546,6 +547,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0337-house-robber-iii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0337-house-robber-iii) |
+| [0518-coin-change-ii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0678-valid-parenthesis-string) |
@@ -1350,4 +1352,12 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0518-coin-change-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
