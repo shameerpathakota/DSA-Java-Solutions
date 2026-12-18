@@ -158,6 +158,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -581,6 +582,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3665-twisted-mirror-path-count) |
@@ -695,6 +697,7 @@
 | [2483-minimum-penalty-for-a-shop](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [3364-minimum-positive-sum-subarray](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3903-smallest-stable-index-i](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3903-smallest-stable-index-i) |
@@ -1375,4 +1378,8 @@
 | ------- |
 | [0322-coin-change](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/0518-coin-change-ii) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/shameerpathakota/DSA-Java-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
